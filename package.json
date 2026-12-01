@@ -30,7 +30,7 @@
   "devDependencies": {
     "@types/cross-spawn": "^6.0.6",
     "@types/node": "^22.18.10",
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^7.1.0",
     "markdownlint": "^0.40.0",
     "markdownlint-rule-search-replace": "^1.2.0",
     "markdownlint-rule-titlecase": "^0.1.0",
